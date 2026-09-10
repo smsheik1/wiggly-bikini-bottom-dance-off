@@ -1,0 +1,442 @@
+{
+  "schemaVersion": 2,
+  "format": "bikini-bottom-dance-off-v1",
+  "rubricVersion": "1.0.0",
+  "evaluatedAt": "2026-08-09T00:32:31.050Z",
+  "overall": {
+    "status": "pass",
+    "score": 85,
+    "provisionalScore": 85,
+    "grade": "B",
+    "passingScore": 85,
+    "scoreMeaning": "blind creative quality only; technical validity is reported separately as pass or fail",
+    "technicalStatus": "pass",
+    "technicalPassed": 16,
+    "technicalTotal": 16
+  },
+  "technicalCriteria": [
+    {
+      "id": "width",
+      "label": "Reel width",
+      "threshold": "exactly 1080 px",
+      "measurementPath": "measured.width",
+      "status": "pass",
+      "measured": "1080",
+      "explanation": "Reel width met its threshold (exactly 1080 px)."
+    },
+    {
+      "id": "height",
+      "label": "Reel height",
+      "threshold": "exactly 1920 px",
+      "measurementPath": "measured.height",
+      "status": "pass",
+      "measured": "1920",
+      "explanation": "Reel height met its threshold (exactly 1920 px)."
+    },
+    {
+      "id": "fps",
+      "label": "Frame rate",
+      "threshold": "30 fps ±0.01",
+      "measurementPath": "measured.fps",
+      "status": "pass",
+      "measured": "30",
+      "explanation": "Frame rate met its threshold (30 fps ±0.01)."
+    },
+    {
+      "id": "duration",
+      "label": "Complete runtime",
+      "threshold": "47 sec ±0.08",
+      "measurementPath": "measured.durationSeconds",
+      "status": "pass",
+      "measured": "47",
+      "explanation": "Complete runtime met its threshold (47 sec ±0.08)."
+    },
+    {
+      "id": "audio",
+      "label": "Playable audio track",
+      "threshold": "audio stream present",
+      "measurementPath": "measured.audioCodec",
+      "status": "pass",
+      "measured": "aac",
+      "explanation": "Playable audio track met its threshold (audio stream present)."
+    },
+    {
+      "id": "countdownBeeps",
+      "label": "Three audible countdown beeps",
+      "threshold": "every beep window at least -45 dB",
+      "measurementPath": "measured.beepWindowMeanDb",
+      "status": "pass",
+      "measured": "-36.1, -36.1, -33.9",
+      "explanation": "Three audible countdown beeps met its threshold (every beep window at least -45 dB)."
+    },
+    {
+      "id": "danceMusic",
+      "label": "Music during every dance",
+      "threshold": "every dance window at least -45 dB",
+      "measurementPath": "measured.songWindowMeanDb",
+      "status": "pass",
+      "measured": "5 measurements",
+      "explanation": "Music during every dance met its threshold (every dance window at least -45 dB)."
+    },
+    {
+      "id": "dialogueVoices",
+      "label": "Dialogue is audible",
+      "threshold": "every dialogue window at least -45 dB",
+      "measurementPath": "measured.dialogueWindowMeanDb",
+      "status": "pass",
+      "measured": "5 measurements",
+      "explanation": "Dialogue is audible met its threshold (every dialogue window at least -45 dB)."
+    },
+    {
+      "id": "countdownGapsSilent",
+      "label": "Countdown has clean gaps",
+      "threshold": "silent windows at most -65 dB",
+      "measurementPath": "measured.silentWindowMeanDb",
+      "status": "pass",
+      "measured": "-91, -91, -91",
+      "explanation": "Countdown has clean gaps met its threshold (silent windows at most -65 dB)."
+    },
+    {
+      "id": "fiveSecondSolos",
+      "label": "Every solo has showcase time",
+      "threshold": "each solo at least 5 sec",
+      "measurementPath": "measured.soloDurationSeconds",
+      "status": "pass",
+      "measured": "5.121, 5.121, 5.121, 5.121",
+      "explanation": "Every solo has showcase time met its threshold (each solo at least 5 sec)."
+    },
+    {
+      "id": "nineSecondGroupFinale",
+      "label": "Full group finale",
+      "threshold": "exactly 9 sec",
+      "measurementPath": "measured.groupFinaleDurationSeconds",
+      "status": "pass",
+      "measured": "9",
+      "explanation": "Full group finale met its threshold (exactly 9 sec)."
+    },
+    {
+      "id": "uninterruptedFinaleSources",
+      "label": "Dedicated finale motions",
+      "threshold": "all four finale clips rendered",
+      "measurementPath": "measured.finaleRenderedClipCount",
+      "status": "pass",
+      "measured": "4",
+      "explanation": "Dedicated finale motions met its threshold (all four finale clips rendered)."
+    },
+    {
+      "id": "finaleMotionContinuity",
+      "label": "Nobody freezes in the finale",
+      "threshold": "zero freeze events over 0.75 sec",
+      "measurementPath": "measured.finaleFreezeEventCounts",
+      "status": "pass",
+      "measured": "0, 0, 0, 0",
+      "explanation": "Nobody freezes in the finale met its threshold (zero freeze events over 0.75 sec)."
+    },
+    {
+      "id": "closingCharacterMovesDuringCta",
+      "label": "Closing performer stays alive",
+      "threshold": "CTA frame hashes differ",
+      "measurementPath": "measured.closingMotionFrameHashes",
+      "status": "pass",
+      "measured": "02c080b9059c5902edb4dc4d0fd11fdc8446c964a80571a1e33c24d3fe2fd0c1, ad076aa7d109d8639599f9a67cec3819d2571c02b0ab51089b21eccdaa36a1b7",
+      "explanation": "Closing performer stays alive met its threshold (CTA frame hashes differ)."
+    },
+    {
+      "id": "closingChorusVoices",
+      "label": "Four-character closing chorus",
+      "threshold": "four distinct voices",
+      "measurementPath": "measured.closingChorusVoiceCount",
+      "status": "pass",
+      "measured": "4",
+      "explanation": "Four-character closing chorus met its threshold (four distinct voices)."
+    },
+    {
+      "id": "seamlessReplayFrame",
+      "label": "Replay seam",
+      "threshold": "half-scale luma SSIM at least 0.995",
+      "measurementPath": "measured.loopSeam.score",
+      "status": "pass",
+      "measured": "0.999",
+      "explanation": "Replay seam met its threshold (half-scale luma SSIM at least 0.995)."
+    }
+  ],
+  "blindCriteria": [
+    {
+      "id": "character-integrity",
+      "label": "Character integrity",
+      "weight": 20,
+      "criticalFloor": 2,
+      "question": "Do faces, eyes, silhouettes, limbs, intersections, and framing preserve each character's recognizable identity throughout the Reel?",
+      "anchors": {
+        "0": "Identity breaks, destructive melting, missing anatomy, or unusable framing prevents honest assessment.",
+        "1": "A major or repeated deformation makes at least one character feel unfinished or intermittently unrecognizable.",
+        "2": "Characters remain recognizable, but repeated clipping, eye drift, limb confusion, or awkward framing is visibly distracting.",
+        "3": "Identity and anatomy remain stable; only brief cosmetic oddities appear and none distract from the performance.",
+        "4": "Every character remains immediately recognizable in motion; anatomy and intersections stay clean even in demanding poses."
+      },
+      "status": "scored",
+      "rating": 3,
+      "ratingLabel": "Ready",
+      "confidence": "high",
+      "evidence": [
+        {
+          "startSeconds": 3.2,
+          "endSeconds": 14.5,
+          "observation": "SpongeBob and Patrick remain immediately recognizable through the opening, handoff, tilts, and body sways; their eyes, faces, silhouettes, and clothing stay coherent inside their panels."
+        },
+        {
+          "startSeconds": 17.5,
+          "endSeconds": 31,
+          "observation": "Mr. Krabs keeps a stable eye-stalk, claw, shirt, and round-body silhouette while leaning and turning, and Squilliam's head, eyes, nose, arms, and torso remain coherent during his bends and arm poses."
+        },
+        {
+          "startSeconds": 34.5,
+          "endSeconds": 40,
+          "observation": "All four characters remain identifiable during the finale, including side and back-facing turns, without visible melting, limb loss, or destructive intersections."
+        }
+      ],
+      "rationale": "Identity and anatomy hold throughout the finished Reel. A few poses are simplified and stylized, but they remain readable and do not create a meaningful integrity failure.",
+      "score": 17,
+      "evidenceSummary": "3.2-14.5s: SpongeBob and Patrick remain immediately recognizable through the opening, handoff, tilts, and body sways; their eyes, faces, silhouettes, and clothing stay coherent inside their panels.; 17.5-31s: Mr. Krabs keeps a stable eye-stalk, claw, shirt, and round-body silhouette while leaning and turning, and Squilliam's head, eyes, nose, arms, and torso remain coherent during his bends and arm poses.; 34.5-40s: All four characters remain identifiable during the finale, including side and back-facing turns, without visible melting, limb loss, or destructive intersections.",
+      "explanation": "Identity and anatomy hold throughout the finished Reel. A few poses are simplified and stylized, but they remain readable and do not create a meaningful integrity failure."
+    },
+    {
+      "id": "motion-performance",
+      "label": "Motion quality and performance",
+      "weight": 20,
+      "criticalFloor": 2,
+      "question": "Does the retargeted movement look intentional, continuous, and expressive without freezing, melting, foot chaos, dead poses, or meaningless sway?",
+      "anchors": {
+        "0": "Motion is absent, broken, or impossible to assess.",
+        "1": "Freezes, severe sliding, dead poses, or chaotic retargeting repeatedly interrupt the performance.",
+        "2": "The routine is understandable, but repeated stiffness, foot sliding, empty sway, or weak gestures reduce impact.",
+        "3": "Movement reads as intentional and stable with only brief stiffness or low-amplitude moments.",
+        "4": "Movement is continuous, controlled, characterful, and clearly sells the performance; transitions feel authored."
+      },
+      "status": "scored",
+      "rating": 3,
+      "ratingLabel": "Ready",
+      "confidence": "high",
+      "evidence": [
+        {
+          "startSeconds": 4,
+          "endSeconds": 14.5,
+          "observation": "SpongeBob performs a compact arm-and-body sequence before Patrick takes over with broad leans and sways; the changes are continuous and intentionally staged."
+        },
+        {
+          "startSeconds": 17.5,
+          "endSeconds": 31,
+          "observation": "Mr. Krabs works his claws and torso through a distinct routine, while Squilliam bends, turns, and raises his arms in a separate performance style without freezing or foot chaos."
+        },
+        {
+          "startSeconds": 34.5,
+          "endSeconds": 40,
+          "observation": "The finale keeps all four moving through coordinated turns and gestures, though several moves are low-amplitude and read more as sways or pose changes than full-bodied dancing."
+        }
+      ],
+      "rationale": "The movement is stable, intentional, and expressive enough to ship. Its main limitation is restrained amplitude and occasional rigid-body simplicity, which keeps it from feeling exceptional.",
+      "score": 17,
+      "evidenceSummary": "4-14.5s: SpongeBob performs a compact arm-and-body sequence before Patrick takes over with broad leans and sways; the changes are continuous and intentionally staged.; 17.5-31s: Mr. Krabs works his claws and torso through a distinct routine, while Squilliam bends, turns, and raises his arms in a separate performance style without freezing or foot chaos.; 34.5-40s: The finale keeps all four moving through coordinated turns and gestures, though several moves are low-amplitude and read more as sways or pose changes than full-bodied dancing.",
+      "explanation": "The movement is stable, intentional, and expressive enough to ship. Its main limitation is restrained amplitude and occasional rigid-body simplicity, which keeps it from feeling exceptional."
+    },
+    {
+      "id": "dance-readability",
+      "label": "Dance readability and variety",
+      "weight": 15,
+      "question": "Does every solo read as a distinct showcase, fit its panel, and give way to a finale where all four dancers register?",
+      "anchors": {
+        "0": "The dance-off structure cannot be identified or assessed.",
+        "1": "Multiple showcases are hard to distinguish or follow, or the finale fails to register all four dancers.",
+        "2": "The order is legible, but at least two routines feel too similar, too small, cropped, or underperformed.",
+        "3": "Every solo and the finale are easy to follow and sufficiently distinct; minor repetition does not confuse the contest.",
+        "4": "Every solo has a memorable, distinct movement idea and the finale lets all four dancers register at once."
+      },
+      "status": "scored",
+      "rating": 3,
+      "ratingLabel": "Ready",
+      "confidence": "high",
+      "evidence": [
+        {
+          "startSeconds": 3.2,
+          "endSeconds": 31,
+          "observation": "Each solo is clearly handed off with a bright character-colored border, a fixed name and dance label, and a visibly different movement vocabulary for SpongeBob, Patrick, Mr. Krabs, and Squilliam."
+        },
+        {
+          "startSeconds": 34.5,
+          "endSeconds": 40,
+          "observation": "The 'FINAL ROUND - EVERYBODY WIGGLE!' section shows all four panels active at once, and each dancer continues to register independently."
+        }
+      ],
+      "rationale": "The grid and highlight system make the showcase order unmistakable, and the routines have enough variety to distinguish the competitors. The fixed four-panel view keeps the performers relatively small and reduces the impact of individual moves.",
+      "score": 12.75,
+      "evidenceSummary": "3.2-31s: Each solo is clearly handed off with a bright character-colored border, a fixed name and dance label, and a visibly different movement vocabulary for SpongeBob, Patrick, Mr. Krabs, and Squilliam.; 34.5-40s: The 'FINAL ROUND - EVERYBODY WIGGLE!' section shows all four panels active at once, and each dancer continues to register independently.",
+      "explanation": "The grid and highlight system make the showcase order unmistakable, and the routines have enough variety to distinguish the competitors. The fixed four-panel view keeps the performers relatively small and reduces the impact of individual moves."
+    },
+    {
+      "id": "edit-story-flow",
+      "label": "Edit, pacing, and story flow",
+      "weight": 15,
+      "question": "Do the countdown, handoffs, taunts, solos, finale, CTA, and replay bridge form one clear and energetic sequence?",
+      "anchors": {
+        "0": "The required sequence is absent or cannot be assessed.",
+        "1": "Confusing order, missing beats, or repeated pacing stalls make the edit feel unfinished.",
+        "2": "The story remains understandable, but repeated staging, awkward transitions, or a long hold creates a noticeable energy drop.",
+        "3": "The complete sequence is clear and energetic with only one or two minor pacing or transition blemishes.",
+        "4": "Every beat advances the contest; handoffs are crisp, pacing escalates, and no section overstays its purpose."
+      },
+      "status": "scored",
+      "rating": 3,
+      "ratingLabel": "Ready",
+      "confidence": "high",
+      "evidence": [
+        {
+          "startSeconds": 0,
+          "endSeconds": 3.2,
+          "observation": "A bold three-count establishes the dance-off and flows directly into SpongeBob's opening line."
+        },
+        {
+          "startSeconds": 7.5,
+          "endSeconds": 31,
+          "observation": "Patrick, Mr. Krabs, and Squilliam hand off in a clear taunt-then-solo pattern, supported by captions, colored panel emphasis, and rhythmic slide transitions."
+        },
+        {
+          "startSeconds": 34.5,
+          "endSeconds": 47,
+          "observation": "The group finale resolves into a large 'WHO WON?' CTA, then the file returns cleanly to the countdown when replayed."
+        }
+      ],
+      "rationale": "The Reel has a coherent escalation from premise to rounds to finale and CTA. The full-board slide transitions briefly crop headlines and labels around several handoffs, but the sequence remains easy to follow.",
+      "score": 12.75,
+      "evidenceSummary": "0-3.2s: A bold three-count establishes the dance-off and flows directly into SpongeBob's opening line.; 7.5-31s: Patrick, Mr. Krabs, and Squilliam hand off in a clear taunt-then-solo pattern, supported by captions, colored panel emphasis, and rhythmic slide transitions.; 34.5-47s: The group finale resolves into a large 'WHO WON?' CTA, then the file returns cleanly to the countdown when replayed.",
+      "explanation": "The Reel has a coherent escalation from premise to rounds to finale and CTA. The full-board slide transitions briefly crop headlines and labels around several handoffs, but the sequence remains easy to follow."
+    },
+    {
+      "id": "audio-voice-performance",
+      "label": "Audio and voice performance",
+      "weight": 10,
+      "criticalFloor": 2,
+      "question": "Is dialogue intelligible and well paced, are voices associated with the right characters, and do music entrances and exits feel deliberate?",
+      "anchors": {
+        "0": "Required audio is absent, unusable, or not perceptible in the review environment.",
+        "1": "Primary dialogue is repeatedly hard to understand, assigned to the wrong character, badly timed, or overwhelmed by music.",
+        "2": "The story can be heard, but at least one repeated mix, timing, pronunciation, or performance weakness reduces clarity or energy.",
+        "3": "All required speech is intelligible and correctly associated; only minor synthetic tone, pacing, or mix polish remains.",
+        "4": "Every line is clear, expressive, correctly associated, and cleanly mixed; music and silence strengthen each handoff."
+      },
+      "status": "scored",
+      "rating": 3,
+      "ratingLabel": "Ready",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "startSeconds": 3,
+          "endSeconds": 10.8,
+          "observation": "SpongeBob's opening and Patrick's taunt are intelligible over the music and align with the matching caption and highlighted character panel."
+        },
+        {
+          "startSeconds": 15,
+          "endSeconds": 27.6,
+          "observation": "Mr. Krabs's and Squilliam's taunts remain understandable, are paced to their visual handoffs, and are associated with the correct color-coded captions and active panels."
+        },
+        {
+          "startSeconds": 41,
+          "endSeconds": 47,
+          "observation": "The closing line lands above the music, followed by a deliberate brief audio release that supports the loop back into the countdown."
+        }
+      ],
+      "rationale": "Dialogue, music, and handoffs work together without an intelligibility failure, and the voices are clearly associated with the intended characters. Delivery is somewhat synthetic and less expressive than the visual taunts, leaving room for polish.",
+      "score": 8.5,
+      "evidenceSummary": "3-10.8s: SpongeBob's opening and Patrick's taunt are intelligible over the music and align with the matching caption and highlighted character panel.; 15-27.6s: Mr. Krabs's and Squilliam's taunts remain understandable, are paced to their visual handoffs, and are associated with the correct color-coded captions and active panels.; 41-47s: The closing line lands above the music, followed by a deliberate brief audio release that supports the loop back into the countdown.",
+      "explanation": "Dialogue, music, and handoffs work together without an intelligibility failure, and the voices are clearly associated with the intended characters. Delivery is somewhat synthetic and less expressive than the visual taunts, leaving room for polish."
+    },
+    {
+      "id": "reels-composition",
+      "label": "Reels composition and captions",
+      "weight": 10,
+      "criticalFloor": 2,
+      "question": "Do important faces, movement, labels, and captions remain readable in the vertical frame and clear of expected Reels overlays?",
+      "anchors": {
+        "0": "The intended vertical presentation is unusable or cannot be assessed.",
+        "1": "A major composition problem repeatedly hides, crops, or miniaturizes important performance or captions.",
+        "2": "Important content remains understandable, but repeated small scale, clipping, weak contrast, or excessive visually empty space reduces impact.",
+        "3": "Faces, motion, labels, and captions stay readable and overlay-safe; deliberate outer-background breathing room is not a defect by itself.",
+        "4": "The vertical composition feels intentionally filled, every important element is instantly readable, and overlay-safe negative space looks designed."
+      },
+      "status": "scored",
+      "rating": 3,
+      "ratingLabel": "Ready",
+      "confidence": "high",
+      "evidence": [
+        {
+          "startSeconds": 3.2,
+          "endSeconds": 31,
+          "observation": "The 2x2 grid keeps every face, colored name tag, active border, and dance label readable, while taunt captions use high-contrast type in a dedicated lane below the panels."
+        },
+        {
+          "startSeconds": 34.5,
+          "endSeconds": 46.5,
+          "observation": "The finale headline and oversized CTA remain centered and readable, and the lower portion of the 9:16 frame retains generous breathing room for expected Reels overlays."
+        }
+      ],
+      "rationale": "The layout is clear and overlay-conscious, with strong contrast and stable labels. The persistent four-panel grid makes performers smaller than ideal, and transition frames briefly clip peripheral text, but important information stays understandable.",
+      "score": 8.5,
+      "evidenceSummary": "3.2-31s: The 2x2 grid keeps every face, colored name tag, active border, and dance label readable, while taunt captions use high-contrast type in a dedicated lane below the panels.; 34.5-46.5s: The finale headline and oversized CTA remain centered and readable, and the lower portion of the 9:16 frame retains generous breathing room for expected Reels overlays.",
+      "explanation": "The layout is clear and overlay-conscious, with strong contrast and stable labels. The persistent four-panel grid makes performers smaller than ideal, and transition frames briefly clip peripheral text, but important information stays understandable."
+    },
+    {
+      "id": "hook-payoff-replay",
+      "label": "Hook, payoff, and replay desire",
+      "weight": 10,
+      "question": "Does the opening create curiosity, does the finale and CTA deliver a payoff, and does the ending make another viewing feel natural?",
+      "anchors": {
+        "0": "The hook-to-loop experience is absent or cannot be assessed.",
+        "1": "The opening is slow or confusing, the payoff is missing, or the ending actively discourages replay.",
+        "2": "The required pieces exist, but a weak climax, long ending, or obvious seam noticeably lowers the urge to rewatch.",
+        "3": "Hook, payoff, CTA, and loop are all clear and effective; only minor polish limits replay desire.",
+        "4": "The hook creates immediate curiosity, the finale clearly raises the energy, the CTA invites participation, and the seam rewards replay."
+      },
+      "status": "scored",
+      "rating": 3,
+      "ratingLabel": "Ready",
+      "confidence": "high",
+      "evidence": [
+        {
+          "startSeconds": 0,
+          "endSeconds": 3.2,
+          "observation": "The large countdown and 'WHO CAN DANCE BEST?' question create an immediate, understandable competition hook."
+        },
+        {
+          "startSeconds": 34.5,
+          "endSeconds": 46.5,
+          "observation": "All four dancers return for the final round, followed by the direct 'WHO WON?' and comment-your-winner CTA."
+        },
+        {
+          "startSeconds": 46.5,
+          "endSeconds": 47,
+          "observation": "The darkened CTA ending cuts naturally back to the same four-panel board and countdown at the opening, making replay feel intentional."
+        }
+      ],
+      "rationale": "The hook, group payoff, and loop are structurally strong and make another viewing natural. The relatively restrained choreography prevents the finale from becoming a truly standout payoff.",
+      "score": 8.5,
+      "evidenceSummary": "0-3.2s: The large countdown and 'WHO CAN DANCE BEST?' question create an immediate, understandable competition hook.; 34.5-46.5s: All four dancers return for the final round, followed by the direct 'WHO WON?' and comment-your-winner CTA.; 46.5-47s: The darkened CTA ending cuts naturally back to the same four-panel board and countdown at the opening, making replay feel intentional.",
+      "explanation": "The hook, group payoff, and loop are structurally strong and make another viewing natural. The relatively restrained choreography prevents the finale from becoming a truly standout payoff."
+    }
+  ],
+  "criticalFailures": [],
+  "reviewIssues": [],
+  "firstPass": {
+    "verdict": "ready",
+    "replayFeelsNatural": true,
+    "observation": "The competition premise, color-coded handoffs, taunts, finale, and CTA are immediately legible, and the countdown makes the loop feel intentional. The choreography reads clearly but relies on relatively small sways, turns, and arm gestures, so the payoff feels polished rather than spectacular."
+  },
+  "reviewer": {
+    "kind": "agent",
+    "id": "blind-eval-beta"
+  },
+  "evidence": {
+    "qualityReport": "quality-report.json",
+    "reviewPacket": "review-packet.json",
+    "blindReview": "blind-review.json",
+    "contactSheet": "contact-sheet.png"
+  }
+}

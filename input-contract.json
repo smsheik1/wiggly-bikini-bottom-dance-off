@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "choreographySelection": {
+    "command": "node runner.mjs choreograph --run=<id>",
+    "seedRule": "The song, run ID, Format version, and ordered roster produce a reproducible default seed; --seed=<label> deliberately rerolls it.",
+    "soloRule": "All 25 bundled starter motions are eligible; the four solo assignments are distinct.",
+    "finaleRule": "Only motions lasting at least nine seconds are eligible; the four finale assignments are distinct.",
+    "reactionRule": "Reaction assignments are distinct while the catalog has enough compatible motions.",
+    "withinRunRule": "The official selector does not repeat any motion across the twelve assignments in one video.",
+    "cooldownRule": "The selector avoids the corresponding role assignments from the two most recent local runs and relaxes the oldest run first only when required.",
+    "exclusionRule": "Character-motion exclusions require preserved rendered evidence in assets/motion-exclusions.json."
+  },
+  "required": ["title", "songTitle", "songFile", "songExcerptStart", "openingLine", "closingLine", "characters"],
+  "properties": {
+    "title": {"type": "string", "minLength": 1, "maxLength": 60},
+    "songTitle": {"type": "string", "minLength": 1, "maxLength": 80},
+    "songFile": {"type": "string", "pattern": "^[a-zA-Z0-9._-]+$"},
+    "songExcerptStart": {"type": "number", "minimum": 0},
+    "outerBackground": {
+      "type": "string",
+      "enum": ["deep-ocean", "retro-tv", "dance-club", "control-room"],
+      "default": "deep-ocean"
+    },
+    "openingLine": {"type": "string", "minLength": 1, "maxLength": 40},
+    "closingLine": {"type": "string", "minLength": 1, "maxLength": 58},
+    "characters": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["characterId", "motionId", "finaleMotionId", "reactionMotionId", "label", "taunt", "color"],
+        "properties": {
+          "characterId": {"type": "string", "enum": ["spongebob", "patrick", "mr-krabs", "squilliam", "squidward", "sandy", "sonic-modern", "flynn-rider", "kermit-pirate", "kermit-sci-fi", "mario", "olaf", "aqua", "ratchet", "larry", "batman-animated", "dr-doofenshmirtz", "ferb", "phineas"]},
+          "motionId": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+          "finaleMotionId": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+          "reactionMotionId": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+          "label": {"type": "string", "minLength": 1, "maxLength": 30},
+          "taunt": {"type": "string", "minLength": 0, "maxLength": 58},
+          "color": {"type": "string", "pattern": "^#[0-9a-fA-F]{6}$"}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
